@@ -8,4 +8,23 @@ This page demostrates the concurrent and sync of multi-thread/process using Pyth
 
 
 * [Multiprocessing in Python | Set 1 (Introduction)](https://www.geeksforgeeks.org/multiprocessing-python-set-1/)
+* multiprocessing of fork in python, run following code in python instead of notebook;
+`# Python code to create child process 
+import os
+  
+def parent_child():
+    n = os.fork()
+  
+    # n greater than 0  means parent process
+    if n > 0:
+        print(n)
+        print("Parent process and id is : ", os.getpid())
+  
+    # n equals to 0 means child process
+    else:
+        print(n)
+        print("Child process and id is : ", os.getpid())
+          
+# Driver code
+parent_child()`
 * [Multiprocessing in Python | Set 2 (Communication between processes)](https://www.geeksforgeeks.org/multiprocessing-python-set-2/?ref=rp)
