@@ -42,15 +42,12 @@ def thread_left(s1,s2):
         s2.release()
         time.sleep(1)
 
-
 def thread_right(s1,s2):
     for _ in range(10):
         s2.acquire()
         print("right")
         s1.release()
         time.sleep(1)
-
-
 
 def main_task():
     s1 = threading.Semaphore(1)
